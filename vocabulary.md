@@ -161,3 +161,122 @@ former бывший прежний
 otherwise в противном случае
 edge край
 intact нетронутый
+segregation разделение
+superfluous излишний
+voluminous объёмный
+tend to склонны к
+survey опрос исследование
+emit излучать
+curb бордюр
+kick to the curb выставить за дверь
+bid делать ставку предлагать цену попытка
+downtown центр города
+thirsty испытывающий жажду
+starve голодать
+throughout повсюду везде 
+rebound отскакивать
+acute острый
+angle угол
+sophomore студент второго курса
+engaging увлекательный
+appeal обращаться
+appealing привлекательный
+commonly обычно
+elemental стихийный
+deal сделка иметь дело
+reinterpret переосмыслить
+agenda повестка дня
+density плотность
+cargo груз
+layout макет
+dispatch отправлять
+respectively соответсвенно
+cumbersome громоздкий
+esoteric эзотерический(тайный скрытый для определённого круга лица)
+evidence доказательство
+tense напряженный
+harass изводить
+intense интенсивный
+for instance например
+instance экземпляр пример
+dredge удалить ненужные вещи со дна водного источника
+suspicious подозрительный
+instant мгновенный
+tremendous огромный поразительный
+hardship трудности
+screw up испортить
+exceed превосходить
+exceeded превысил
+intention намерение
+immediately немедленно
+inner внутренний
+synchronously синхронно
+robust крепкий
+pipe труба
+above выше
+property свойство собственность
+rid избавлять освобождать
+await ожидать
+simultaneously одновременно
+aid помогать
+succeed достигать успеха
+assume предполагать
+suffer страдать
+smack хлопать привкус
+propogate распространять
+maintain поддерживать сохранять
+burst всплеск вспышка
+bursty прерывистый пульсирующий
+batch партия пакет серия группа
+accomplish выполнить
+beyond вне
+subtlety тонкость
+arise возникать
+sink раковина
+inbound входящий
+emit излучать
+hollow имеющий дыру или пустоту внутри
+principal главный
+basement подвал
+confront столкнуться
+celestial небесный
+surface поверхность
+wither вянуть
+comprehend постигать
+incomprehensible непонятный
+essence сущность
+essential необходимый
+impede препятствовать
+impediment нарушение
+feasible осуществимый
+feasibility осуществимость
+vary варьироваться
+snip надрезать
+snippet отрывок
+stock запас
+restock перезаполнение
+disorder беспорядок
+constitute составлять
+arrange договориться
+entwined переплетённый
+entwine обвить переплетать
+beforehand заранее
+namesake тёзка
+disrupt нарушать
+precise точный
+indicate, point out указать
+clue зацепка
+choke душить задыхаться
+revise исправлять
+stagnant застойный
+affair роман(с кем то)
+unrequited love безответная любовь
+wound ранить
+handicap инвалидность
+handicapped инвалид
+willingly охотно вольно
+generic common общий
+mug морда рожа кружка
+sparklers бенгальские огни
+contribute способствовать
+credential удостоверение
